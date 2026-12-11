@@ -12,8 +12,6 @@
 
 - CEED - https://www.ceed.iitb.ac.in/2027/
 
-- NATA - not found
-
 - NCHMCT JEE - https://exams.nta.nic.in/nchm-jee/
 
 
